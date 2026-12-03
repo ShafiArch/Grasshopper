@@ -19,7 +19,7 @@ Two options:
 1. **Edit on GitHub.** Open a file, pencil icon, change, Commit changes. Pages redeploys in one or two minutes.
 2. **Clone and push.** `git clone https://github.com/ShafiArch/Grasshopper.git`, edit, commit, push. For a Claude session to push, the Claude GitHub App must be installed on the ShafiArch account for this repository (https://github.com/apps/claude/installations/select_target) and GitHub must be connected in claude.ai settings. Without that, Claude can read the repo but pushes are refused with 403.
 
-**Cache rule (important):** `index.html` loads the scripts and stylesheet with `?v=N`. Whenever any `.js` or `.css` changes, raise that number in `index.html` or visitors keep the cached old file. The current value is in `index.html` (it was `v=13` at handoff). The tool page `add.html` loads its scripts with a timestamp instead, so it never caches.
+**Cache rule (important):** `index.html` loads the scripts and stylesheet with `?v=N`. Whenever any `.js` or `.css` changes, raise that number in `index.html` or visitors keep the cached old file. The current value is in `index.html` (it was `v=15` at handoff). The tool page `add.html` loads its scripts with a timestamp instead, so it never caches.
 
 To check what Pages is serving: View page source and look at the `?v=` value, or wait a few minutes; the Pages CDN can lag a commit by up to ten minutes.
 
